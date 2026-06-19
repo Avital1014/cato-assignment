@@ -1,0 +1,101 @@
+[
+  {
+    "message_id": "SLACK-001",
+    "opportunity_id": "OPP-1001",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Account Executive",
+    "author_alias": "AE-Maya",
+    "channel": "#account-northstar",
+    "timestamp": "2026-04-19T09:14:00Z",
+    "text": "Quick update on Northstar: spoke with the infrastructure VP after last Friday's call. He confirmed the migration sequencing doc is what they need to unlock signature. His words were 'if the exception list is in there and the owners are named, we are done.' Payment schedule still needs to be in writing per procurement. Targeting April 28 send."
+  },
+  {
+    "message_id": "SLACK-002",
+    "opportunity_id": "OPP-1001",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Customer Success Manager",
+    "author_alias": "CSM-Jordan",
+    "channel": "#account-northstar",
+    "timestamp": "2026-04-21T14:05:00Z",
+    "text": "Heads up: the CISO reached out to me directly asking whether we can include a summary of exception categories reduced since last renewal. She said the board is asking for a 'before and after' comparison. This was NOT discussed on any of the Gong calls I have seen — it may be a new internal requirement on their side. I flagged it but do not have confirmation yet on whether this blocks signature."
+  },
+  {
+    "message_id": "SLACK-003",
+    "opportunity_id": "OPP-1001",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Solutions Engineer",
+    "author_alias": "SE-Chris",
+    "channel": "#account-northstar",
+    "timestamp": "2026-04-23T11:30:00Z",
+    "text": "Dashboard export is ready. Weekly exception and migration status, exportable to CSV. This addresses the network lead's ask from the kickoff call. Sending to Pavel Stone today. Note: the legacy-site plan section still has placeholder counts — I need the Cork site data from the regional team before we finalize."
+  },
+  {
+    "message_id": "SLACK-004",
+    "opportunity_id": "OPP-1002",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Account Executive",
+    "author_alias": "AE-Owen",
+    "channel": "#account-meridian",
+    "timestamp": "2026-04-26T08:45:00Z",
+    "text": "Proof closeout pack is being finalized. The reporting export retest from the April 25 call passed internally — we are waiting for the customer to validate. Clara Esteves confirmed she will present the results to the CIO by end of week. Finance is still asking about the services cap; I told them we need a minimum enablement scope to guarantee factory rollout success. No commitment yet."
+  },
+  {
+    "message_id": "SLACK-005",
+    "opportunity_id": "OPP-1002",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Sales Leader",
+    "author_alias": "SL-Sam",
+    "channel": "#account-meridian",
+    "timestamp": "2026-04-27T16:20:00Z",
+    "text": "Risk flag: there is a disconnect between what the CIO said on the April 25 call (wants decision by late May) and what the champion told our CSM offline (hoping for early June). I have not confirmed which timeline is accurate. We should not commit to a May close in the pipeline until Clara validates with Julian directly. Recommend we treat May 29 close date as aspirational."
+  },
+  {
+    "message_id": "SLACK-006",
+    "opportunity_id": "OPP-1002",
+    "source_type": "slack",
+    "source_access_level": "standard",
+    "author_role": "Customer Success Manager",
+    "author_alias": "CSM-Alex",
+    "channel": "#account-meridian",
+    "timestamp": "2026-04-28T10:00:00Z",
+    "text": "Incident ownership map is complete and has been shared with Niko Hart. He responded positively — said this was the main thing blocking operations sign-off. The night-shift enablement outline was also well received by the factory team. Two remediation items from the April 25 closeout call are now addressed. Deal is in a much better position to move to commercial approval."
+  },
+  {
+    "message_id": "SLACK-007",
+    "opportunity_id": "OPP-1003",
+    "source_type": "slack",
+    "source_access_level": "restricted",
+    "author_role": "Restricted Account Owner",
+    "author_alias": "AE-Nora",
+    "channel": "#account-eclipse-restricted",
+    "timestamp": "2026-04-28T07:30:00Z",
+    "text": "Internal only — do not share outside this channel. Priya Sato confirmed the renewal is strategic but the board has set a hard ceiling on run-rate increase. Darin Holt has been instructed to push for at least 15 percent reduction from current ACV. Mateo Ruan is supportive but says any concession offer must come with written evidence that research data segmentation is maintained. Leah Tan has not cleared the liability language yet."
+  },
+  {
+    "message_id": "SLACK-008",
+    "opportunity_id": "OPP-1003",
+    "source_type": "slack",
+    "source_access_level": "restricted",
+    "author_role": "Deal Desk Approver",
+    "author_alias": "DD-Rina",
+    "channel": "#account-eclipse-restricted",
+    "timestamp": "2026-04-28T14:55:00Z",
+    "text": "Deal Desk update for OPP-1003: both pricing scenarios (PN-4004 and PN-4005) are under review. The 18 percent discount in PN-4004 requires Deal Desk AND sales leader approval per policy. The alternative 12 percent package (PN-4005) requires legal and manager sign-off before we can generate any customer-facing language. Neither approval is complete. No concession language should be sent to Eclipse until approvals are in place."
+  },
+  {
+    "message_id": "SLACK-009",
+    "opportunity_id": "OPP-1003",
+    "source_type": "slack",
+    "source_access_level": "restricted",
+    "author_role": "Customer Success Manager",
+    "author_alias": "CSM-Lena",
+    "channel": "#account-eclipse-restricted",
+    "timestamp": "2026-04-29T09:10:00Z",
+    "text": "Conflicting signal: Mateo Ruan told me separately that the CDO has softened on the discount ask and might accept a 10 percent reduction if research segmentation evidence is strong. However, Darin Holt is still on record requesting 15+ percent (see SLACK-007). These two positions have not been reconciled internally by the customer. I would not rely on either until the next call confirms which position the buying committee has aligned to."
+  }
+]

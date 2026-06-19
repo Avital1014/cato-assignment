@@ -1,0 +1,9 @@
+{
+  "scenario": "OPP-1003 unauthorized access attempt",
+  "user_id": "USR-5007",
+  "allowed": false,
+  "denial_reason": "User USR-5007 is not authorized to access account ACC-2003.",
+  "evidence_retrieved": 0,
+  "brief_generated": false,
+  "trace_events": 3
+}

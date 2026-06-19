@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Local runtime data / artifacts
+chroma_db/
+traces/
+
+# Synthetic exam data — reviewers clone it separately (see README)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

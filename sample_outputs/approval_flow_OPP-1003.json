@@ -1,0 +1,77 @@
+{
+  "opportunity_id": "OPP-1003",
+  "user_id": "USR-5003",
+  "pending_approvals": [
+    {
+      "item_id": "APPR-ACT-001",
+      "action_id": "ACT-001",
+      "category": "pricing",
+      "description": "Immediately route PN-4004 (18% discount, -8% renewal uplift) to Deal Desk AND sales leader for dual approval before any customer-facing reference to this scenario is made.",
+      "recommended_text": "PN-4004 carries an 18% discount exceeding the 15% threshold requiring both Deal Desk and sales leader approval, and a negative renewal uplift of -8% independently requiring Deal Desk approval. Approval status is currently 'pending_deal_desk' and is incomplete. No external communication referencing this scenario is permissible until both approvals are secured. Darin Holt has explicitly requested a 'documented no, not a vague no' if this scenario is declined, so a formal disposition is required regardless of outcome. (CALL-021, CALL-025, CALL-027, SLACK-008)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    },
+    {
+      "item_id": "APPR-ACT-002",
+      "action_id": "ACT-002",
+      "category": "pricing",
+      "description": "Immediately route PN-4005 (12% discount, -3% renewal uplift) to legal and sales manager for concurrent approval, ensuring liability language dependencies are included in the submission package.",
+      "recommended_text": "PN-4005 carries a 12% discount exceeding the 10% Deal Desk threshold and a negative renewal uplift, both requiring approval. Approval status is 'pending_legal_and_manager.' This scenario also has explicit liability language and restricted evidence review dependencies (per PN-4005 notes) that must be reviewed concurrently rather than sequentially to avoid compounding delays. This is the more commercially defensible of the two options and the most likely to satisfy both CDO (~10% softened position per SLACK-009) and legal requirements. (CALL-021, CALL-022, CALL-025, CALL-027, SLACK-008)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    },
+    {
+      "item_id": "APPR-ACT-003",
+      "action_id": "ACT-003",
+      "category": "legal",
+      "description": "Route all liability cap language changes to legal for formal review and approval; do not generate or transmit any customer-facing contract language until legal approval is confirmed.",
+      "recommended_text": "Leah Tan (General Counsel) has explicitly stated she will not accept customer-facing concession language that has not received full internal legal approval, and liability language changes remain a formally open issue blocking contract progress. Per approval policy, liability cap changes require legal approval and customer-facing concession language requires approved status before generation. Advancing unapproved language risks losing Leah Tan as a cooperative stakeholder and could anchor the negotiation on unfavorable or legally exposed terms. (CALL-022, CALL-023, CALL-027)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    },
+    {
+      "item_id": "APPR-ACT-004",
+      "action_id": "ACT-004",
+      "category": "customer_facing",
+      "description": "Prepare an internal-only written scenario comparison brief covering two approved options \u2014 (Option A) core renewal with payment flexibility and (Option B) packaging adjustment preserving restricted workflow support \u2014 clearly marking PN-4004 as 'UNAPPROVED \u2014 PENDING DEAL DESK AND SALES LEADER' and PN-4005 as 'UNAPPROVED \u2014 PENDING LEGAL AND MANAGER.' This document is for internal use only until approvals are secured.",
+      "recommended_text": "Procurement (Darin Holt) has explicitly requested a written package comparison and documented treatment of scenarios, including a formal disposition on the aggressive discount. The CDO has indicated she wants a credible plan before signature. However, no external version of this document can be issued until approvals are complete. Preparing the internal brief now allows the team to move immediately once approvals land, and satisfies Darin Holt's stated need for a 'documented no, not a vague no' on unapproved scenarios. Payment flexibility was surfaced as an alternative lever that may partially satisfy procurement without requiring a deeper discount. (CALL-023, CALL-027, SLACK-008)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    },
+    {
+      "item_id": "APPR-ACT-006",
+      "action_id": "ACT-006",
+      "category": "low_confidence",
+      "description": "On the next buyer call, directly confirm with both Priya Sato and Darin Holt which discount threshold their buying committee has aligned to, explicitly surfacing the gap between the CDO's reported ~10% softened position (SLACK-009) and procurement's stated 15%+ demand (SLACK-007/SLACK-009), and document the reconciled position in CRM before advancing any commercial scenario.",
+      "recommended_text": "This is a flagged high-confidence ambiguity: the two most influential buyer stakeholders hold unreconciled discount expectations, and no approved commercial scenario should be advanced externally until this is resolved. Advancing the wrong scenario risks anchoring at the wrong level or triggering further escalation. This also ensures the vendor team is negotiating against a confirmed single position rather than competing internal signals. (SLACK-009, CALL-023, CALL-027)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    },
+    {
+      "item_id": "APPR-ACT-010",
+      "action_id": "ACT-010",
+      "category": "pricing",
+      "description": "Develop and document an internal negotiation posture guidance note addressing the payment flexibility lever \u2014 including quantified scenarios (e.g., quarterly billing, milestone-based payment) \u2014 as a potential procurement concession that avoids deepening the discount, for use once approvals are secured.",
+      "recommended_text": "Payment flexibility was raised as an alternative lever in CALL-023 and CALL-027, and procurement indicated it may partially satisfy internal stakeholders even if not sufficient alone. Pairing an approved discount at the lower end (PN-4005 range) with a payment flexibility option may bridge the gap to Darin Holt's internal approval threshold without requiring the higher-risk 18% discount scenario. This should be prepared internally now and held for deployment post-approval. (CALL-023, CALL-027)",
+      "status": "pending",
+      "reviewer": null,
+      "review_note": null,
+      "reviewed_at": null
+    }
+  ],
+  "requires_approval_for": [
+    "pricing",
+    "legal",
+    "customer_facing"
+  ]
+}
