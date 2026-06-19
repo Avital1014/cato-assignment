@@ -50,15 +50,22 @@ def call_llm(
     system: str,
     user_message: str,
     max_tokens: int = 4096,
+    temperature: float = 0.0,
 ) -> tuple[str, TraceEvent]:
     """
     Call Claude, return (response_text, TraceEvent).
     The TraceEvent contains the full prompt and response for observability.
+
+    temperature defaults to 0.0: every agent here does grounded, structured work
+    (extraction, classification, evidence-cited synthesis) where we want the same
+    answer to the same inputs — reproducible briefs and stable evals. Callers can
+    override per-call if a more exploratory task is ever added.
     """
     client = _client()
     response = client.messages.create(
         model=model,
         max_tokens=max_tokens,
+        temperature=temperature,
         system=system,
         messages=[{"role": "user", "content": user_message}],
     )
@@ -78,6 +85,7 @@ def call_llm(
         cost_usd=cost,
         details={
             "max_tokens": max_tokens,
+            "temperature": temperature,
             "stop_reason": response.stop_reason,
         },
     )
